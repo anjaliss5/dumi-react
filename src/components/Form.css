@@ -1,0 +1,94 @@
+.job-form-container {
+  background: #fff;
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.job-form-container h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.job-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.form-row input,
+.form-row select {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+textarea.job-desc,
+textarea {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+button.view-btn {
+  padding: 0.75rem 2rem;
+  background-color: #1976d2;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+button.view-btn:hover {
+  background-color: #155a9e;
+}
+.candidate-heading {
+  margin: 0 auto 20px;
+  font-size: 24px;
+  color: #333;
+  text-align: center;
+  width: 100%;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-right: 16px;
+  flex: 1;
+  position: relative;
+}
+
+/* Ensure space is reserved even if there's no error */
+.error-text {
+  color: red;
+  font-size: 0.75rem;
+  min-height: 16px; /* Reserve space */
+  margin-top: 4px;
+  line-height: 1;
+}
+
+/* Red border for invalid fields */
+input.error,
+select.error {
+  border: 1px solid red;
+}
